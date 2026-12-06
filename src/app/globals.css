@@ -2736,3 +2736,81 @@ a.contact-card:hover {
     padding-left: 12px;
   }
 }
+
+
+
+/* BLOCK */
+.as-block {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #020617;
+  padding: 20px;
+}
+
+.as-card {
+  width: 100%;
+  max-width: 620px;
+  background: #020617;
+  border: 1px solid #1e293b;
+  border-radius: 18px;
+  padding: 40px;
+  box-shadow: 0 0 60px rgba(0, 0, 0, 0.7);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+.as-status {
+  display: inline-block;
+  margin-bottom: 18px;
+  padding: 6px 12px;
+  font-size: 11px;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: #ef4444;
+  border: 1px solid #ef4444;
+  background: rgba(239, 68, 68, 0.08);
+  border-radius: 6px;
+}
+
+.as-title {
+  font-size: 30px;
+  color: #f8fafc;
+  margin-bottom: 16px;
+  font-weight: 600;
+}
+
+.as-text {
+  font-size: 15px;
+  line-height: 1.65;
+  color: #94a3b8;
+  margin-bottom: 14px;
+}
+
+.as-warning {
+  margin-top: 20px;
+  padding: 14px;
+  border-left: 4px solid #ef4444;
+  background: rgba(239, 68, 68, 0.05);
+  color: #cbd5f5;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.as-footer {
+  margin-top: 28px;
+  font-size: 12px;
+  color: #475569;
+}
+
+.as-link {
+  color: #64748b;
+  text-decoration: none;
+  transition: all 0.2s ease;
+  padding-right: 5px;
+}
+
+.as-link:hover {
+  color: #e2e8f0;
+  text-decoration: underline;
+}

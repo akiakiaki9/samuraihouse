@@ -51,16 +51,45 @@ export default function RootLayout({ children }) {
         <link rel="icon" href="/images/logo.png" type="image/png" />
       </head>
       <body>
-        <CartProvider>
-          <Header />
-          <main className="site-main">{children}</main>
-          <Footer />
-          <CartDrawer />
-        </CartProvider>
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
-        />
+        <div className="as-block">
+          <div className="as-card">
+
+            <div className="as-status">
+              Доступ ограничен
+            </div>
+
+            <h1 className="as-title">
+              Сайт отключён
+            </h1>
+
+            <p className="as-text">
+              Доступ к сайту Samurai House ограничен в связи с неоплатой за выполненный проект.
+              Работы были завершены в полном объёме.
+            </p>
+
+            <p className="as-text">
+              Наша команда не оказывает услуги без оплаты и строго соблюдает условия сотрудничества.
+            </p>
+
+            <div className="as-warning">
+              Мы не рекомендуем сотрудничество с клиентами, которые не выполняют свои финансовые обязательства.
+              Сайт будет восстановлен только после полного расчёта.
+            </div>
+
+            <div className="as-footer">
+              <a
+                href="https://akbarsoft.uz"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="as-link"
+              >
+                Akbar Soft
+              </a>
+              • Официальное уведомление
+            </div>
+
+          </div>
+        </div>
       </body>
     </html>
   );
